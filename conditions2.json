@@ -1,0 +1,659 @@
+1 страница 
+
+
+
+Сайт только в черно зеленых цветах как логотип 
+Лого - https://drive.google.com/file/d/1QGITtRffh_kYZQz7DK1TtlEufv_cEtVA/view?usp=sharing
+
+На заднем фоне крутящийся глобус желательно с зеленными оттенками 
+
+Заголовок - MINTREX: The Future of Global Liquidity. 
+подзаголовок - Next-generation processing engine for emerging markets. Scale your operations with our unified infrastructure.
+
+
+
+вместо «Get in touch» - Access Protocol
+вместо «View services» - Explore Solutions
+
+Справа внизу сделать кнопку на телеграм канал как у тебя и на ватсап 
+Сыллки на тг и ватсап чуть позже скину их сделать надо
+
+
+
+При нажатие на «About»
+
+перекидывает на страничку 
+
+
+
+Заголовок - Engineering Global Liquidity
+Подзаголовок - MINTREX is a premier processing protocol bridging the gap between global capital and regional payment ecosystems.
+
+Текст « Over 50+ …» поменять на - Powering Settlements Across 20+ Countries
+
+и внизу чтобы также прокручивались флаги этих стран Пакистан Бангладеш Индия Непал Тунис Египет Эфиопия Камбоджа Ямайка Уругвай Коста Рика Эквадор Гондурас Сальвадор Панама Доминиканская республика Гватемала Аргентина
+
+
+
+1. Текстовый блок (Верхняя часть)
+
+Здесь мы полностью отказываемся от фразы "Who We Are", как ты и просил. Мы заменяем её на термин, описывающий суть вашего бизнеса.
+
+Надзаголовок (Маленький серый текст): Infrastructure (Инфраструктура)
+
+Главный заголовок (Большой белый текст): Unified Processing Layer (Унифицированный Процессинговый Слой)
+
+Подзаголовок (Центральный текстовый абзац):
+
+"MINTREX is a premier operational protocol engineered for seamless, high-velocity asset handling across emerging markets. We operate at the intersection of institutional liquidity and regional payment ecosystems, removing friction through instant settlements and full operational transparency."
+
+(Перевод: MINTREX — это ведущий операционный протокол, разработанный для бесперебойной и высокоскоростной обработки активов на развивающихся рынках. Мы работаем на стыке институциональной ликвидности и региональных платежных экосистем, устраняя барьеры благодаря мгновенным расчетам и полной операционной прозрачности).
+
+2. Блок Статистики (Три карточки внизу)
+
+Мы заменим абстрактные цифры на ваши конкретные операционные достижения в 20+ странах.
+
+Карточка 1 (Была: 150+ Businesses)
+
+Число: 20+ Strategic Jurisdictions (Стратегических Юрисдикций)
+
+Подпись: "Unified infrastructure active across top high-growth emerging markets in LATAM, Africa, and South Asia." (Унифицированная инфраструктура активна на ключевых быстрорастущих развивающихся рынках в Латинской Америке, Африке и Южной Азии).
+
+Карточка 2 (Была: 1M+ Hours)
+
+Число: 100+ Integrated APMs (Интегрированных APM)
+
+Подпись: "Direct access to 100+ regional alternative payment methods and wallets through a single gateway interface." (Прямой доступ к 100+ региональным альтернативным методам оплаты и кошелькам через единый интерфейс шлюза).
+
+Карточка 3 (Была: 95% Faster)
+
+Число: < 2s Settlement Time (Время Расчетов)
+
+Подпись: "Institutional liquidity flow with validation times under 2 seconds for guaranteed transaction finality." (Поток институциональной ликвидности со временем валидации менее 2 секунд для гарантированной финальности транзакций).
+
+3. Советы по дизайну во Framer (чтобы сохранить «дорогую» атмосферу):
+
+Цветовая палитра: Используй твой фирменный неоново-мятный (#00FFC8) цвет только для самих цифр (20+, 100+, < 2s). Весь текст описаний оставь белым или светло-серым. Это сделает цифры визуально главными.
+
+Свечение: Добавь цифрам легкое мятное свечение (Drop Shadow с размытием 10-15px и прозрачностью 30%). Это создаст эффект «High-Tech» дашборда.
+
+Иконки: В шаблоне Xtract есть иконки над цифрами. Я рекомендую их убрать или заменить на ультра-минималистичные контурные иконки в мятном цвете (глобус, QR-код, секундомер), чтобы не перегружать макет.
+
+Карточки: Сделай карточки полупрозрачными с легким эффектом Glassmorphism (Backdrop Blur: 10px) и очень тонкой мятной обводкой (0.5px), как мы обсуждали для «стеклянных виджетов».
+
+
+
+
+1. Текстовый блок (Верхняя часть)
+
+Здесь мы полностью отказываемся от фразы "The Values Behind Xtract". Мы заменяем её на термин, описывающий архитектуру вашей сети.
+
+Надзаголовок (Маленький серый текст): Infrastructure Core (Ядро Инфраструктуры)
+
+Главный заголовок (Большой белый текст): Network Pillars (Столпы Сети)
+
+Подзаголовок (Центральный текстовый абзац):
+
+"Our core infrastructure is engineered for seamless liquidity flow. From high-velocity processing to deep regional connectivity, MINTREX operates on the intersection of institutional-grade technology and strategic market access."
+
+(Перевод: Наша основная инфраструктура разработана для бесперебойного потока ликвидности. От высокоскоростного процессинга до глубокой региональной связности, MINTREX работает на стыке институциональных технологий и стратегического доступа к рынкам).
+
+2. Блок Статистики (Четыре карточки внизу)
+
+Мы заменим абстрактные ценности на ваши конкретные технологические достижения.
+
+Карточка 1 (Была: Driving Innovation Forward)
+
+Иконка: 🚀 (Ракета, как иконка высокой скорости)
+
+Заголовок: High-Velocity Processing (Высокоскоростной Процессинг)
+
+Описание: "Engineered for institutional-grade volumes. We eliminate friction with instant processing and real-time validation, ensuring unmatched transaction speed across complex markets."
+
+(Перевод: Разработан для институциональных объемов. Мы устраняем барьеры благодаря мгновенному процессингу и валидации в реальном времени, обеспечивая непревзойденную скорость транзакций на сложных рынках).
+
+Карточка 2 (Была: Committed to Integrity & Trust)
+
+Иконка: 🤝 (Рукопожатие, как иконка связности)
+
+Заголовок: Regional APM Connectivity (Связность с Региональными APM)
+
+Описание: "Direct integration with 100+ localized alternative payment methods (APM) and local wallets across LatAm, Africa, and South Asia through a single, secure gateway interface."
+
+(Перевод: Прямая интеграция с 100+ локализованными альтернативными методами оплаты (APM) и локальными кошельками в Латинской Америке, Африке и Южной Азии через единый безопасный шлюз).
+
+Карточка 3 (Была: Empowering Business Growth)
+
+Иконка: ⚙️ (Шестеренка, как иконка стабильной работы)
+
+Заголовок: 24/7 Node Stability (Стабильность Узлов 24/7)
+
+Описание: "Your high-volume flows depend on uptime. Our network operates with multiple regional nodes, providing institutional-grade stability and reliability in strategic jurisdictions."
+
+(Перевод: Ваши высокообъемные потоки зависят от аптайма. Наша сеть работает с несколькими региональными узлами, обеспечивая институциональную стабильность и надежность в стратегических юрисдикциях).
+
+Карточка 4 (Была: Putting Customers First)
+
+Иконка: 🔍 (Лупа, как иконка прозрачности)
+
+Заголовок: Operational Transparency (Операционная Прозрачность)
+
+Описание: "Complete visibility over your liquidity flow. Real-time monitoring, instant settlements with guaranteed finality, and full transaction reporting within our single gateway dashbaord."
+
+(Перевод: Полная видимость вашего потока ликвидности. Мониторинг в реальном времени, мгновенные расчеты с гарантированной финальностью и полная отчетность по транзакциям в единой панели шлюза).
+
+3. Советы по дизайну во Framer (чтобы сохранить «дорогую» атмосферу):
+
+Цветовая палитра: Используй твой фирменный неоново-мятный (#00FFC8) цвет только для самих иконок и главных заголовков внутри карточек (High-Velocity, regional APM и т.д.). Весь текст описаний оставь белым или светло-серым. Это сделает заголовки визуально главными.
+
+Свечение: Добавь иконкам и заголовкам легкое мятное свечение (Drop Shadow с размытием 10-15px и прозрачностью 30%). Это создаст эффект «High-Tech» дашборда.
+
+Карточки: Сделай карточки полупрозрачными с легким эффектом Glassmorphism (Backdrop Blur: 10px) и очень тонкой мятной обводкой (0.5px), как мы обсуждали для «стеклянных виджетов».
+
+
+
+
+1. Верхняя часть (Заголовок и подзаголовок)
+
+Надзаголовок (Why us): Заменяем на The Difference (Разница).
+
+Главный заголовок (H1):
+
+Transforming Regional Capital Flow
+(Трансформация регионального потока капитала)
+
+Подзаголовок:
+
+"See how our institutional-grade infrastructure outperforms outdated P2P settlement methods in efficiency, speed, and reliability."
+(Узнайте, как наша инфраструктура институционального уровня превосходит устаревшие методы P2P-расчетов в эффективности, скорости и надежности).
+
+2. Блок Сравнения (Две карточки)
+
+Здесь мы жестко противопоставляем хаос и риски P2P структуре и скорости MINTREX. Используй белые крестики (X) для P2P и мятные галочки (✓) для MINTREX.
+
+Левая карточка (P2P - Риск)
+
+Заголовок: Outdated P2P Model (Устаревшая P2P-модель)
+
+Список (с крестиками):
+
+X  Fragmented P2P Liquidity (Фрагментированная P2P-ликвидность)
+
+X  Limited by Individual Availability (Ограничено доступностью частных лиц)
+
+X  High Transaction Counterparty Risk (Высокий риск контрагента по транзакции)
+
+X  Slow & Inconsistent Process Times (Медленное и непостоянное время обработки)
+
+X  Manual Validation Hurdles (Ручные барьеры при валидации)
+
+X  Disconnected Operational Reporting (Разобщенная операционная отчетность)
+
+Правая карточка (MINTREX - Скорость)
+
+Заголовок: MINTREX Node Infrastructure (Инфраструктура узлов MINTREX)
+
+Список (с мятными галочками):
+
+✓  Unified Institutional Liquidity (Унифицированная институциональная ликвидность)
+
+✓  24/7 Node Stability & Access (Стабильность узлов и доступ 24/7)
+
+✓  Guaranteed Asset Finality (Гарантированная финальность активов)
+
+✓  Instant Processing Gateway (Мгновенный процессинговый шлюз)
+
+✓  Automated Real-Time Validation (Автоматическая валидация в реальном времени)
+
+✓  Integrated Management Dashboard (Интегрированная панель управления)
+
+3. Советы по дизайну во Framer (чтобы сохранить «дорогую» атмосферу):
+
+Цветовая палитра: Используй твой фирменный неоново-мятный (#00FFC8) цвет только для мятных галочек и, возможно, для заголовка правой карточки. Описания оставь белыми или светло-серыми. Свечение (Drop Shadow) добавь только правой карточке, чтобы она «горела» надежностью.
+
+Стиль "Стекла": Примени к карточкам легкий эффект Glassmorphism (Backdrop Blur), как мы обсуждали для других блоков.
+
+
+
+1. Текстовый блок (Верхняя часть)
+
+Мы полностью отказываемся от фразы "Meet the Minds Behind Xtract". Мы заменяем её на термин, описывающий статус операционного ядра вашей сети.
+
+Надзаголовок (Our Team): Заменяем на The Node Stack (Стек Узлов) или Operational Core (Операционное Ядро).
+
+Главный заголовок (H1):
+
+Architecting the Global Flow
+(Проектируем глобальный поток)
+
+Подзаголовок:
+
+"MINTREX brings together technology, institutional strategy, and deep regional integration to engineer seamless high-velocity liquidity operations across emerging markets."
+
+
+2. Блок Сравнения (Три карточки внизу)
+
+ заменим LinkedIn и технические символы в твоем фирменном мятном цвете (#00FFC8).
+
+Фото: Как ты и просил, в эти карточки ты загрузишь новые фото. Они должны быть в темных 
+тонах, как на image_38.png, чтобы сохранить премиальность.
+
+
+Картинки будут на гугл диске 
+Карточка 1 (Alex Carter)
+
+Заголовок (Роль): Regional Protocol Lead (Региональный Лидер Протокола)
+
+Символ (вместо LinkedIn): ⚙️ (Шестеренка или символ процессора, символизирующий сеть узлов). Сделай его мятным.
+
+Описание: "Regional strategy and node integration leader across LATAM, Africa, and South Asia for strategic connectivity." (Лидер по региональной стратегии и интеграции узлов в Латинской Америке, Африке и Южной Азии для стратегической связности).
+
+Карточка 2 ( Ariana Voss)
+
+Заголовок (Роль): Institutional Liquidity Architect (Институциональный Архитектор Ликвидности)
+
+Символ (вместо LinkedIn): ⚡ (Молния, как символ высокой скорости процессинга). Сделай её мятной.
+
+Описание: "Engineering high-velocity processing gateways and instant settlement engine finality across complex jurisdictions." (Проектирование высокоскоростных процессинговых шлюзов и движка мгновенных расчетов для финальности активов в сложных юрисдикциях).
+
+Карточка 3 (Была: Ryan Mitchell)
+
+Заголовок (Роль): Infrastructure Compliance & Security (Соответствие Инфраструктуры и Безопасность)
+
+Символ (вместо LinkedIn): 🔒 (Замок, как символ безопасности). Сделай его мятным.
+
+Описание: "Institutional-grade stability, guaranteed transaction visibility, and rigorous cross-border operational transparency." (Стабильность институционального уровня, гарантированная видимость транзакций и строгая операционная прозрачность для трансграничных операций).
+
+3. Советы по дизайну во Framer (чтобы сохранить «дорогую» атмосферу):
+
+Цветовая палитра: Используй твой фирменный неоново-мятный (#00FFC8) цвет только для самих технических символов (⚙️, ⚡, 🔒) и, возможно, для заголовков ролей внутри карточек. Весь текст описаний оставь белым или светло-серым. Свечение (Drop Shadow) добавь только этим символам.
+
+Стиль "Стекла": Примени к карточкам легкий эффект Glassmorphism (Backdrop Blur), как мы обсуждали для «стеклянных виджетов».
+
+
+
+1. Верхняя часть (Заголовок)
+
+Надзаголовок (FAQs): Оставляем или меняем на Operations (Операции).
+
+Главный заголовок: Network Operations & Settlements (Операции сети и расчеты).
+
+Подзаголовок: Key insights into our strategic regional integration and liquidity flow. (Ключевая информация о нашей региональной интеграции и потоках ликвидности).
+
+2. Список вопросов (Accordion)
+
+Я составил вопросы специально под твой запрос про депозиты и предоплату:
+
+What is the standard settlement model? (Какова стандартная модель расчетов?)
+
+Ответ: "Depending on the jurisdiction, we operate on either a pre-funded or a real-time settlement basis. For specific high-growth regions, a strategic deposit is required to ensure instant liquidity finality." (В зависимости от юрисдикции мы работаем либо на основе предоплаты, либо на основе расчетов в реальном времени. Для определенных быстрорастущих регионов требуется стратегический депозит для обеспечения мгновенной ликвидности).
+
+Which jurisdictions require pre-payment? (Какие юрисдикции требуют предоплату?)
+
+Ответ: "Specific nodes in Asia and Africa operate on a pre-funded model to guarantee 24/7 validation. Please contact your account manager for the full regional requirements list." (Определенные узлы в Азии и Африке работают по модели предоплаты для гарантии валидации 24/7. Пожалуйста, свяжитесь с менеджером для получения полного списка региональных требований).
+
+How fast is the validation process? (Насколько быстр процесс валидации?)
+
+Ответ: "Across our entire 20+ jurisdiction network, validation is instantaneous. Asset finality is usually achieved in under 2 seconds through our unified gateway." (Во всей нашей сети из 20+ юрисдикций валидация происходит мгновенно. Финальность активов обычно достигается менее чем за 2 секунды через наш единый шлюз).
+
+What are the minimum liquidity requirements? (Каковы минимальные требования к ликвидности?)
+
+Ответ: "MINTREX is designed for institutional-grade volumes. Minimum flow requirements vary by region and asset type. Access is granted after our standard compliance onboarding." (MINTREX разработан для институциональных объемов. Требования к минимальному потоку варьируются в зависимости от региона. Доступ предоставляется после стандартного процесса комплаенса).
+
+Do you provide real-time reporting? (Предоставляете ли вы отчетность в реальном времени?)
+
+Ответ: "Yes. Every account has access to a dedicated dashboard providing full visibility over settlements, node status, and regional liquidity balances 24/7." (Да. У каждого аккаунта есть доступ к выделенной панели управления, обеспечивающей полную видимость расчетов, статуса узлов и балансов ликвидности 24/7).
+
+3. Советы по дизайну для MINTREX:
+
+Цвет стрелочек: Сделай иконки раскрытия списка (стрелочки справа) в твоем фирменном неоново-мятном (#00FFC8) цвете.
+
+Рамки: Чтобы блок смотрелся «дороже», добавь пунктам списка очень тонкую (0.5px) обводку или сделай их в стиле Glassmorphism (Backdrop Blur), который мы использовали на других страницах.
+
+Акцент: Если хочешь выделить вопрос про депозит, добавь маленькую мятную точку-индикатор рядом с заголовком этого вопроса.
+
+
+
+1. Верхняя часть (Заголовок)
+
+Надзаголовок (FAQs): Оставляем или меняем на Operations (Операции).
+
+Главный заголовок: Network Operations & Settlements (Операции сети и расчеты).
+
+Подзаголовок: Key insights into our strategic regional integration and liquidity flow. (Ключевая информация о нашей региональной интеграции и потоках ликвидности).
+
+2. Список вопросов (Accordion)
+
+Я составил вопросы специально под твой запрос про депозиты и предоплату:
+
+What is the standard settlement model? (Какова стандартная модель расчетов?)
+
+Ответ: "Depending on the jurisdiction, we operate on either a pre-funded or a real-time settlement basis. For specific high-growth regions, a strategic deposit is required to ensure instant liquidity finality." (В зависимости от юрисдикции мы работаем либо на основе предоплаты, либо на основе расчетов в реальном времени. Для определенных быстрорастущих регионов требуется стратегический депозит для обеспечения мгновенной ликвидности).
+
+Which jurisdictions require pre-payment? (Какие юрисдикции требуют предоплату?)
+
+Ответ: "Specific nodes in Asia and Africa operate on a pre-funded model to guarantee 24/7 validation. Please contact your account manager for the full regional requirements list." (Определенные узлы в Азии и Африке работают по модели предоплаты для гарантии валидации 24/7. Пожалуйста, свяжитесь с менеджером для получения полного списка региональных требований).
+
+How fast is the validation process? (Насколько быстр процесс валидации?)
+
+Ответ: "Across our entire 20+ jurisdiction network, validation is instantaneous. Asset finality is usually achieved in under 2 seconds through our unified gateway." (Во всей нашей сети из 20+ юрисдикций валидация происходит мгновенно. Финальность активов обычно достигается менее чем за 2 секунды через наш единый шлюз).
+
+What are the minimum liquidity requirements? (Каковы минимальные требования к ликвидности?)
+
+Ответ: "MINTREX is designed for institutional-grade volumes. Minimum flow requirements vary by region and asset type. Access is granted after our standard compliance onboarding." (MINTREX разработан для институциональных объемов. Требования к минимальному потоку варьируются в зависимости от региона. Доступ предоставляется после стандартного процесса комплаенса).
+
+Do you provide real-time reporting? (Предоставляете ли вы отчетность в реальном времени?)
+
+Ответ: "Yes. Every account has access to a dedicated dashboard providing full visibility over settlements, node status, and regional liquidity balances 24/7." (Да. У каждого аккаунта есть доступ к выделенной панели управления, обеспечивающей полную видимость расчетов, статуса узлов и балансов ликвидности 24/7).
+
+3. Советы по дизайну для MINTREX:
+
+Цвет стрелочек: Сделай иконки раскрытия списка (стрелочки справа) в твоем фирменном неоново-мятном (#00FFC8) цвете.
+
+Рамки: Чтобы блок смотрелся «дороже», добавь пунктам списка очень тонкую (0.5px) обводку или сделай их в стиле Glassmorphism (Backdrop Blur), который мы использовали на других страницах.
+
+Акцент: Если хочешь выделить вопрос про депозит, добавь маленькую мятную точку-индикатор рядом с заголовком этого вопроса.
+
+
+
+1. Текстовое наполнение
+
+Вместо фразы про ИИ, мы делаем акцент на масштабировании инфраструктуры.
+
+Главный заголовок (H2):
+
+Scale Your Global Infrastructure Today
+(Масштабируйте свою глобальную инфраструктуру сегодня)
+
+Подзаголовок:
+
+"Get instant access to our high-velocity processing layer and start automating your liquidity flow across emerging markets."
+(Получите мгновенный доступ к нашему высокоскоростному процессинговому слою и начните автоматизировать поток ликвидности на развивающихся рынках).
+
+2. Кнопка и действие
+
+Чтобы пользователь просто «тыкал» и попадал на форму/доступ:
+
+Текст на кнопке: OPEN GATEWAY.
+
+Стиль кнопки: Обязательно замени фиолетовый цвет на свой фирменный неоново-мятный (#00FFC8) с черным текстом. Это самая важная кнопка на сайте, она должна «гореть».
+
+Действие: Во Framer настрой клик по этой кнопке на Scroll to Section (если форма внизу) или на Link (если форма на отдельной странице или в виде всплывающего окна/Pop-up).
+
+3. Визуальные изменения (под стиль MINTREX)
+
+Чтобы этот блок выглядел так же круто, как предыдущие:
+
+Фон карточки: Замени фиолетовое свечение на темно-графитовый градиент с очень мягким мятным свечением по углам.
+
+Эффект стекла: Добавь карточке Backdrop Blur (15-20px), чтобы она выглядела как «стеклянная панель».
+
+Микро-деталь: Под кнопкой можно добавить мелкий серый текст: "Institutional-grade security guaranteed" (Безопасность институционального уровня гарантирована). Это повышает доверие перед нажатием.
+
+Итоговый вид блока в Framer:
+
+Scale Your Global Infrastructure Today
+
+Get instant access to our high-velocity processing layer.
+[ OPEN GATEWAY] — (Мятная кнопка)
+
+
+
+ЦЕНТРАЛЬНЫЙ ТЕКСТ (H1 & Description)
+
+2.1 Надзаголовок (Our Services):
+
+Заменить бадж "Our Services" на более технический: THE ECOSYSTEM или OPERATIONAL CORE. Сделать его плоским (flat grey), как на image_48.png.
+
+2.2 Главный заголовок (AI Solutions...):
+
+Переписать H1, чтобы он заменял AI Solutions That Take Your Business to the Next Level.
+
+Новый текст:
+
+HIGH-VELOCITY INFRASTRUCTURE FOR GLOBAL OPERATIONS
+(Высокоскоростная инфраструктура для глобальных операций)
+
+2.3 Подзаголовок (We design...):
+
+Переписать описание, чтобы оно заменяло We design, develop, and implement automation tools....
+
+Новый текст:
+
+"We deploy and maintain a unified processing layer that scales with your business, providing stability in the world's most dynamic emerging markets."
+
+(Перевод: Мы развертываем и поддерживаем единый процессинговый слой, который масштабируется вместе с вашим бизнесом, обеспечивая стабильность на самых динамичных рынках мира).
+
+Примерно вот так 
+можешь на свое усмотрение, как стильно будет 
+
+
+
+можно оставить только на щите текст instant settlement и иконки справа глобус и слева которая иконка, отсальной текст на щите не добавлять
+
+
+
+Примерный вид такой
+
+
+Шар я тебе закину на гугл диск, чтобы ты мог его вырезать и вставить
+
+тз
+1. Левый верхний блок (Gateway Dashboard)
+
+Badge (Надзаголовок): Gateway Dashboard
+
+Заголовок (H2): UNIFIED NETWORK GATEWAY
+
+Основной текст:
+
+"We deploy and maintain a unified processing layer that scales with your business, providing stability in the world's most dynamic emerging markets. From real-time node monitoring to instant liquidity rebalancing, MINTREX operates cross-border flows through a single, secure infrastructure layer."
+
+Кнопки-теги:
+
+Real-time Nodes
+
+Flow Management
+
+API Integrity
+
+2. Левый нижний блок (Live Node Feed — со странами)
+
+Это список в карточках, перепиши их по порядку:
+
+India Node / UPI — Settled < 1s
+
+Pakistan Node / Raast — Settled < 2s
+
+Bangladesh Node / Wallet — Success
+
+Egypt Node / Local APM — Validated
+
+Ethiopia Node / Telebirr — Settled < 3s
+
+3. Правый нижний блок (Settlement Engine)
+
+Badge (Надзаголовок): Processing Layer
+
+Заголовок (H2): GUARANTEED ASSET FINALITY
+
+Основной текст:
+
+"Eliminate the friction of outdated P2P. MINTREX Settlement Engine ensures instant cross-border liquidity rebalancing, removing counterparty risk in under 2 seconds. Direct infrastructure integration into high-growth corridors including India, Pakistan, and East Africa."
+
+Кнопки-теги:
+
+Instant Settlement
+
+No P2P Risk
+
+API Integrity
+
+Instant Validation
+
+20+ Regional Nodes
+
+4. Текст на центральном шаре (Operational Core)
+
+Если ты будешь настраивать карточки вокруг шара отдельно:
+
+Верхняя карточка: OPERATIONAL CORE / Central Validation Hub
+
+Левая верхняя: 20+ Strategic Jurisdictions
+
+Правая верхняя: 100+ Integrated APMs
+
+Левая нижняя: 24/7 Node Stability (и иконка графика)
+
+Правая нижняя: < 2s Validation Time (и иконка часов)
+
+
+
+1. Верхняя часть (Заголовок)
+
+Мы полностью отказываемся от слов про «ИИ». Мы заменяем их на термины, описывающие суть твоего бизнеса: глобальную инфраструктуру ликвидности.
+
+Надзаголовок (Benefits): Заменяем на THE OPERATIONAL ADVANTAGE (Операционное Преимущество).
+
+Главный заголовок (H2):
+
+Transform Global Liquidity with MINTREX
+(Трансформируйте глобальную ликвидность с MINTREX)
+
+Подзаголовок:
+
+"Get an enterprise-grade processing engine. We deploy and maintain a unified layer that ensures direct, frictionless settlement in the world's most dynamic emerging markets."
+
+(Перевод: Получите процессинговый движок корпоративного уровня. Мы развертываем и поддерживаем единый слой, обеспечивающий прямые бесперебойные расчеты на самых динамичных рынках мира).
+
+2. Карточки преимуществ (Три верхние)
+
+Мы заменяем общие фичи на конкретные технологические преимущества твоего процессинга.
+
+Карточка 1 (Была: Increased Productivity)
+
+Иконка (Молния): Оставь или замени на иконку «Сетевой Граф».
+
+Заголовок: REGIONAL CONNECTIVITY (Региональная Связность)
+
+Описание: > "Access a unified gateway with direct, instant connection to high-growth corridors including India, Brazil, and East Africa for unparalleled settlement finality."
+
+(Доступ к единому шлюзу с прямым мгновенным подключением к высокорастущим коридорам, включая Индию, Бразилию и Восточную Африку, для беспрецедентной финальности расчетов).
+
+Карточка 2 (Была: Better Customer Experience)
+
+Иконка (Руки): Замени на иконку «Замок» или «Щит».
+
+Заголовок: GUARANTEED FINALITY (Гарантированная Финальность)
+
+Описание: > "Eliminate the friction and counterparty risks associated with traditional P2P. Achieve asset finality and absolute settlement visibility in complex jurisdictions."
+
+(Устраните трение и риски контрагентов, связанные с традиционным P2P. Достигните финальности активов и абсолютной видимости расчетов в сложных юрисдикциях).
+
+Карточка 3 (Была: 24/7 Availability)
+
+Иконка (Часы): Оставь.
+
+Заголовок: HIGH-VELOCITY PROCESSING (Высокоскоростной Процессинг)
+
+Описание: > "Leverage our high-speed transaction validation engine, ensuring instant cross-border rebalancing and reliable transaction flow validation 24/7."
+
+(Используйте наш высокоскоростной движок валидации транзакций, обеспечивающий мгновенное трансграничное ребалансирование и надежную валидацию потока транзакций 24/7).
+
+3. Карточки преимуществ (Две нижние)
+
+Мы убираем "аналитику" и "снижение затрат" (это слишком маркетингово), заменяя их на «инфраструктуру» и «соответствие».
+
+Карточка 4 (Была: Cost Reduction)
+
+Иконка ($): Оставь.
+
+Заголовок: UNIFIED INFRASTRUCTURE (Унифицированная Инфраструктура)
+
+Описание: > "Get stable, enterprise-grade processing without manual intervention or fragmented settlement routes. Scale efficiently with a guaranteed transaction layer."
+
+(Получите стабильный процессинг корпоративного уровня без ручного вмешательства или фрагментированных маршрутов расчетов. Эффективно масштабируйтесь с гарантированным слоем транзакций).
+
+Карточка 5 (Была: Data-Driven Insights)
+
+Иконка (Диаграмма): Замени на иконку «Сетевой Узел» (Network Node).
+
+Заголовок: OPERATIONAL VISIBILITY (Операционная Видимость)
+
+Описание: > "Gain direct, full-stack transparency into your liquidity flows and node health. Monitor guaranteed finality and regional processing data in real-time."
+
+(Получите прямую полностековую прозрачность ваших потоков ликвидности и работоспособности узлов. Мониторьте гарантированную финальность и данные регионального процессинга в реальном времени).
+
+Карточка 6 (Была: Scalability & Growth)
+
+Иконка (Диаграмма со стрелкой): Оставь.
+
+Заголовок: SEAMLESS REGIONAL SCALE (Бесшовный Региональный Масштаб)
+
+Описание: > "We provide a consistent transaction engine that expands as you need. Seamlessly manage instant cross-border flows without increasing complexity or costs."
+
+(Мы предоставляем постоянный транзакционный движок, который расширяется по мере необходимости. Бесшовно управляйте мгновенными трансграничными потоками без увеличения сложности или затрат).
+
+4. Дизайн-советы по Framer для премиальности:
+
+Цветовая палитра: Глубокий темно-графитовый фон. Используй твой неоново-мятный (#00FFC8) только для:
+
+Самих иконок.
+
+Новых заголовков карточек (заголовки первого уровня). Описания оставь белыми.
+
+Эффект стекла: Примени к карточкам эффект Glassmorphism (Backdrop Blur: 10-15px). Добавь им очень тонкую (0.5px) серую или мятную обводку, как мы обсуждали для «Стеклянных виджетов». Это сделает их «парящими».
+
+
+
+
+1. Заголовки блока (Header)
+
+Надзаголовок (Badge): TESTIMONIALS
+
+Главный заголовок (H2): Trusted by Regional Operators
+
+Подзаголовок: Direct feedback from partners utilizing the MINTREX high-velocity settlement network.
+
+2. Карточки отзывов (4 страны)
+
+Карточка 1: Индия (India)
+
+Имя: Arjan S.
+
+Подпись (под именем): India Processing Node
+
+Текст: "The stability of the MINTREX node in India is unmatched. Replacing fragmented P2P routes with a single UPI-integrated gateway allowed us to handle massive volumes with zero latency."
+
+Рейтинг: 5 мятных звезд.
+
+Карточка 2: Пакистан (Pakistan)
+
+Имя: Zahid M.
+
+Подпись (под именем): Pakistan Settlement Hub
+
+Текст: "Switching to the MINTREX engine was a game-changer for our Pakistan operations. Achieving asset finality via Raast in under 2 seconds completely eliminated our counterparty risks."
+
+Рейтинг: 5 мятных звезд.
+
+Карточка 3: Бангладеш (Bangladesh)
+
+Имя: Rahat F.
+
+Подпись (под именем): Bangladesh Wallet Gateway
+
+Текст: "MINTREX provided the first enterprise-grade infrastructure we've seen for the Bangladesh market. Local wallet integrations are seamless, and the validation flow is incredibly reliable 24/7."
+
+Рейтинг: 5 мятных звезд.
+
+Карточка 4: Эфиопия (Ethiopia)
+
+Имя: Abebe K.
+
+Подпись (под именем): East Africa Liquidity Flow
+
+Текст: "Scaling into Ethiopia used to be a technical hurdle. With the MINTREX pre-funded model and Telebirr integration, we deployed instant liquidity flows in weeks, not months."
+
+Рейтинг: 5 мятных звезд.
+

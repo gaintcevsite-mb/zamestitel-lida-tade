@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MINTREX — The Future of Global Liquidity</title>
+  <meta name="description" content="MINTREX is a next-generation processing engine for emerging markets. Scale your operations with our unified infrastructure across 20+ strategic jurisdictions.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="new%20logo.png">
+</head>
+<body>
+
+  <!-- ════════════ NAVBAR ════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <img src="new%20logo.png" alt="MINTREX Logo">
+      </a>
+      <div class="navbar-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="#faq">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="navbar-cta">Access Protocol</a>
+      </div>
+      <div class="navbar-hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════ HERO ════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-globe"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge badge--accent hero-badge">
+        <span class="badge-dot"></span>
+        Next-Generation Processing Engine
+      </div>
+      <h1>MINTREX: The Future of<br>Global Liquidity.</h1>
+      <p>Next-generation processing engine for emerging markets. Scale your operations with our unified infrastructure.</p>
+      <div class="hero-buttons">
+        <a href="#cta" class="btn btn-primary">
+          Access Protocol
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+        </a>
+        <a href="#services" class="btn btn-outline">
+          Explore Solutions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ COUNTRIES TICKER ════════════ -->
+  <section class="ticker-section">
+    <div class="ticker-label">Powering Settlements Across 20+ Countries</div>
+    <div class="ticker-track" id="tickerTrack">
+      <div class="ticker-item"><span class="flag">🇵🇰</span> Pakistan</div>
+      <div class="ticker-item"><span class="flag">🇧🇩</span> Bangladesh</div>
+      <div class="ticker-item"><span class="flag">🇮🇳</span> India</div>
+      <div class="ticker-item"><span class="flag">🇳🇵</span> Nepal</div>
+      <div class="ticker-item"><span class="flag">🇹🇳</span> Tunisia</div>
+      <div class="ticker-item"><span class="flag">🇪🇬</span> Egypt</div>
+      <div class="ticker-item"><span class="flag">🇪🇹</span> Ethiopia</div>
+      <div class="ticker-item"><span class="flag">🇰🇭</span> Cambodia</div>
+      <div class="ticker-item"><span class="flag">🇯🇲</span> Jamaica</div>
+      <div class="ticker-item"><span class="flag">🇺🇾</span> Uruguay</div>
+      <div class="ticker-item"><span class="flag">🇨🇷</span> Costa Rica</div>
+      <div class="ticker-item"><span class="flag">🇪🇨</span> Ecuador</div>
+      <div class="ticker-item"><span class="flag">🇭🇳</span> Honduras</div>
+      <div class="ticker-item"><span class="flag">🇸🇻</span> El Salvador</div>
+      <div class="ticker-item"><span class="flag">🇵🇦</span> Panama</div>
+      <div class="ticker-item"><span class="flag">🇩🇴</span> Dominican Republic</div>
+      <div class="ticker-item"><span class="flag">🇬🇹</span> Guatemala</div>
+      <div class="ticker-item"><span class="flag">🇦🇷</span> Argentina</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="ticker-item"><span class="flag">🇵🇰</span> Pakistan</div>
+      <div class="ticker-item"><span class="flag">🇧🇩</span> Bangladesh</div>
+      <div class="ticker-item"><span class="flag">🇮🇳</span> India</div>
+      <div class="ticker-item"><span class="flag">🇳🇵</span> Nepal</div>
+      <div class="ticker-item"><span class="flag">🇹🇳</span> Tunisia</div>
+      <div class="ticker-item"><span class="flag">🇪🇬</span> Egypt</div>
+      <div class="ticker-item"><span class="flag">🇪🇹</span> Ethiopia</div>
+      <div class="ticker-item"><span class="flag">🇰🇭</span> Cambodia</div>
+      <div class="ticker-item"><span class="flag">🇯🇲</span> Jamaica</div>
+      <div class="ticker-item"><span class="flag">🇺🇾</span> Uruguay</div>
+      <div class="ticker-item"><span class="flag">🇨🇷</span> Costa Rica</div>
+      <div class="ticker-item"><span class="flag">🇪🇨</span> Ecuador</div>
+      <div class="ticker-item"><span class="flag">🇭🇳</span> Honduras</div>
+      <div class="ticker-item"><span class="flag">🇸🇻</span> El Salvador</div>
+      <div class="ticker-item"><span class="flag">🇵🇦</span> Panama</div>
+      <div class="ticker-item"><span class="flag">🇩🇴</span> Dominican Republic</div>
+      <div class="ticker-item"><span class="flag">🇬🇹</span> Guatemala</div>
+      <div class="ticker-item"><span class="flag">🇦🇷</span> Argentina</div>
+    </div>
+  </section>
+
+  <!-- ════════════ SERVICES HEADER ════════════ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="badge">THE ECOSYSTEM</div>
+        <h2>High-Velocity Infrastructure<br>for Global Operations</h2>
+        <p>We deploy and maintain a unified processing layer that scales with your business, providing stability in the world's most dynamic emerging markets.</p>
+      </div>
+
+      <!-- ── Bento Grid ── -->
+      <div class="bento-grid stagger-children">
+        <!-- Top-Left: Gateway Dashboard -->
+        <div class="bento-card animate-left">
+          <div class="badge badge--accent" style="margin-bottom: 16px;">Gateway Dashboard</div>
+          <h3>Unified Network Gateway</h3>
+          <p>We deploy and maintain a unified processing layer that scales with your business, providing stability in the world's most dynamic emerging markets. From real-time node monitoring to instant liquidity rebalancing, MINTREX operates cross-border flows through a single, secure infrastructure layer.</p>
+          <div class="bento-tags">
+            <span class="bento-tag">Real-time Nodes</span>
+            <span class="bento-tag">Flow Management</span>
+            <span class="bento-tag">API Integrity</span>
+          </div>
+        </div>
+
+        <!-- Top-Right: Operational Core Sphere -->
+        <div class="bento-card bento-sphere animate-right">
+          <img src="%D0%A8%D0%B0%D1%80.png" alt="MINTREX Operational Core — Central Validation Hub" id="sphereImg">
+        </div>
+
+        <!-- Bottom-Left: Live Node Feed -->
+        <div class="bento-card animate-left">
+          <div class="badge" style="margin-bottom: 16px;">Live Node Feed</div>
+          <ul class="node-feed">
+            <li>
+              <span class="node-name"><span class="flag">🇮🇳</span> India Node / UPI</span>
+              <span class="node-status">Settled &lt; 1s</span>
+            </li>
+            <li>
+              <span class="node-name"><span class="flag">🇵🇰</span> Pakistan Node / Raast</span>
+              <span class="node-status">Settled &lt; 2s</span>
+            </li>
+            <li>
+              <span class="node-name"><span class="flag">🇧🇩</span> Bangladesh Node / Wallet</span>
+              <span class="node-status">Success</span>
+            </li>
+            <li>
+              <span class="node-name"><span class="flag">🇪🇬</span> Egypt Node / Local APM</span>
+              <span class="node-status">Validated</span>
+            </li>
+            <li>
+              <span class="node-name"><span class="flag">🇪🇹</span> Ethiopia Node / Telebirr</span>
+              <span class="node-status">Settled &lt; 3s</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Bottom-Right: Settlement Engine -->
+        <div class="bento-card animate-right">
+          <div class="badge badge--accent" style="margin-bottom: 16px;">Processing Layer</div>
+          <h3>Guaranteed Asset Finality</h3>
+          <p>Eliminate the friction of outdated P2P. MINTREX Settlement Engine ensures instant cross-border liquidity rebalancing, removing counterparty risk in under 2 seconds. Direct infrastructure integration into high-growth corridors including India, Pakistan, and East Africa.</p>
+          <div class="bento-tags">
+            <span class="bento-tag">Instant Settlement</span>
+            <span class="bento-tag">No P2P Risk</span>
+            <span class="bento-tag">API Integrity</span>
+            <span class="bento-tag">Instant Validation</span>
+            <span class="bento-tag">20+ Regional Nodes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ BENEFITS ════════════ -->
+  <section class="section" id="benefits">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="badge">THE OPERATIONAL ADVANTAGE</div>
+        <h2>Transform Global Liquidity<br>with MINTREX</h2>
+        <p>Get an enterprise-grade processing engine. We deploy and maintain a unified layer that ensures direct, frictionless settlement in the world's most dynamic emerging markets.</p>
+      </div>
+      <div class="benefits-grid stagger-children">
+        <!-- Card 1 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h4>Regional Connectivity</h4>
+          <p>Access a unified gateway with direct, instant connection to high-growth corridors including India, Brazil, and East Africa for unparalleled settlement finality.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>Guaranteed Finality</h4>
+          <p>Eliminate the friction and counterparty risks associated with traditional P2P. Achieve asset finality and absolute settlement visibility in complex jurisdictions.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h4>High-Velocity Processing</h4>
+          <p>Leverage our high-speed transaction validation engine, ensuring instant cross-border rebalancing and reliable transaction flow validation 24/7.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h4>Unified Infrastructure</h4>
+          <p>Get stable, enterprise-grade processing without manual intervention or fragmented settlement routes. Scale efficiently with a guaranteed transaction layer.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h4>Operational Visibility</h4>
+          <p>Gain direct, full-stack transparency into your liquidity flows and node health. Monitor guaranteed finality and regional processing data in real-time.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h4>Seamless Regional Scale</h4>
+          <p>We provide a consistent transaction engine that expands as you need. Seamlessly manage instant cross-border flows without increasing complexity or costs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ COMPARISON ════════════ -->
+  <section class="section" id="comparison">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="badge">The Difference</div>
+        <h2>Transforming Regional<br>Capital Flow</h2>
+        <p>See how our institutional-grade infrastructure outperforms outdated P2P settlement methods in efficiency, speed, and reliability.</p>
+      </div>
+      <div class="comparison-grid">
+        <!-- P2P Card -->
+        <div class="comparison-card animate-left">
+          <h3>Outdated P2P Model</h3>
+          <ul class="comparison-list">
+            <li><span class="comparison-icon comparison-icon--x">✕</span> Fragmented P2P Liquidity</li>
+            <li><span class="comparison-icon comparison-icon--x">✕</span> Limited by Individual Availability</li>
+            <li><span class="comparison-icon comparison-icon--x">✕</span> High Transaction Counterparty Risk</li>
+            <li><span class="comparison-icon comparison-icon--x">✕</span> Slow & Inconsistent Process Times</li>
+            <li><span class="comparison-icon comparison-icon--x">✕</span> Manual Validation Hurdles</li>
+            <li><span class="comparison-icon comparison-icon--x">✕</span> Disconnected Operational Reporting</li>
+          </ul>
+        </div>
+        <!-- MINTREX Card -->
+        <div class="comparison-card comparison-card--mintrex animate-right">
+          <h3>MINTREX Node Infrastructure</h3>
+          <ul class="comparison-list">
+            <li><span class="comparison-icon comparison-icon--check">✓</span> Unified Institutional Liquidity</li>
+            <li><span class="comparison-icon comparison-icon--check">✓</span> 24/7 Node Stability & Access</li>
+            <li><span class="comparison-icon comparison-icon--check">✓</span> Guaranteed Asset Finality</li>
+            <li><span class="comparison-icon comparison-icon--check">✓</span> Instant Processing Gateway</li>
+            <li><span class="comparison-icon comparison-icon--check">✓</span> Automated Real-Time Validation</li>
+            <li><span class="comparison-icon comparison-icon--check">✓</span> Integrated Management Dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ TESTIMONIALS ════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="badge">TESTIMONIALS</div>
+        <h2>Trusted by Regional Operators</h2>
+        <p>Direct feedback from partners utilizing the MINTREX high-velocity settlement network.</p>
+      </div>
+      <div class="testimonials-grid stagger-children">
+        <!-- Arjan S. — India -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"The stability of the MINTREX node in India is unmatched. Replacing fragmented P2P routes with a single UPI-integrated gateway allowed us to handle massive volumes with zero latency."</p>
+          <div class="testimonial-author">
+            <img src="%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%201.png" alt="Arjan S." class="testimonial-avatar">
+            <div>
+              <div class="testimonial-name">Arjan S.</div>
+              <div class="testimonial-role">India Processing Node</div>
+            </div>
+          </div>
+        </div>
+        <!-- Zahid M. — Pakistan -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"Switching to the MINTREX engine was a game-changer for our Pakistan operations. Achieving asset finality via Raast in under 2 seconds completely eliminated our counterparty risks."</p>
+          <div class="testimonial-author">
+            <img src="%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%202.png" alt="Zahid M." class="testimonial-avatar">
+            <div>
+              <div class="testimonial-name">Zahid M.</div>
+              <div class="testimonial-role">Pakistan Settlement Hub</div>
+            </div>
+          </div>
+        </div>
+        <!-- Rahat F. — Bangladesh -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"MINTREX provided the first enterprise-grade infrastructure we've seen for the Bangladesh market. Local wallet integrations are seamless, and the validation flow is incredibly reliable 24/7."</p>
+          <div class="testimonial-author">
+            <img src="%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%203.png" alt="Rahat F." class="testimonial-avatar">
+            <div>
+              <div class="testimonial-name">Rahat F.</div>
+              <div class="testimonial-role">Bangladesh Wallet Gateway</div>
+            </div>
+          </div>
+        </div>
+        <!-- Abebe K. — Ethiopia -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"Scaling into Ethiopia used to be a technical hurdle. With the MINTREX pre-funded model and Telebirr integration, we deployed instant liquidity flows in weeks, not months."</p>
+          <div class="testimonial-author">
+            <img src="%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%204.png" alt="Abebe K." class="testimonial-avatar">
+            <div>
+              <div class="testimonial-name">Abebe K.</div>
+              <div class="testimonial-role">East Africa Liquidity Flow</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ FAQ ════════════ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="badge">Operations</div>
+        <h2>Network Operations<br>& Settlements</h2>
+        <p>Key insights into our strategic regional integration and liquidity flow.</p>
+      </div>
+      <div class="faq-list animate-on-scroll">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            What is the standard settlement model?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Depending on the jurisdiction, we operate on either a pre-funded or a real-time settlement basis. For specific high-growth regions, a strategic deposit is required to ensure instant liquidity finality.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span style="display:flex;align-items:center;gap:8px;"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;"></span> Which jurisdictions require pre-payment?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Specific nodes in Asia and Africa operate on a pre-funded model to guarantee 24/7 validation. Please contact your account manager for the full regional requirements list.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How fast is the validation process?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Across our entire 20+ jurisdiction network, validation is instantaneous. Asset finality is usually achieved in under 2 seconds through our unified gateway.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            What are the minimum liquidity requirements?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              MINTREX is designed for institutional-grade volumes. Minimum flow requirements vary by region and asset type. Access is granted after our standard compliance onboarding.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you provide real-time reporting?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes. Every account has access to a dedicated dashboard providing full visibility over settlements, node status, and regional liquidity balances 24/7.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ CTA ════════════ -->
+  <section class="section" id="cta">
+    <div class="container">
+      <div class="cta-block animate-on-scroll">
+        <h2>Scale Your Global<br>Infrastructure Today</h2>
+        <p>Get instant access to our high-velocity processing layer and start automating your liquidity flow across emerging markets.</p>
+        <a href="#" class="btn btn-primary">
+          OPEN GATEWAY
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+        </a>
+        <div class="cta-small-text">Institutional-grade security guaranteed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="new%20logo.png" alt="MINTREX" style="height: 32px;">
+          <p>Next-generation processing engine for emerging markets. Unified infrastructure across 20+ strategic jurisdictions.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Navigation</h5>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#services">Services</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h5>Protocol</h5>
+            <a href="#cta">Access Gateway</a>
+            <a href="#benefits">Advantages</a>
+            <a href="#comparison">Infrastructure</a>
+          </div>
+        </div>
+        <div>
+          <h5 style="font-size:0.85rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-secondary);margin-bottom:16px;">Connect</h5>
+          <div class="footer-social">
+            <!-- Telegram -->
+            <a href="#" class="social-btn" title="Telegram" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="#" class="social-btn" title="WhatsApp" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 MINTREX. All rights reserved.</span>
+        <span>Next-Generation Processing Protocol</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
